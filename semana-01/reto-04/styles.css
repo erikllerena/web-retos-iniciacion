@@ -1,3 +1,112 @@
+:root{
+    --text-color1:#212529;
+    --text-color2:#495057;
+    --text-color3:#007bff;
+    --text-color4:#ffffff;
+    --backgound-color1:#f8f9fa;
+    --backgound-color2:#ffffff;
+    --box-shadow:0 2px 6px rgba(0, 0, 0, 0.2);
+    --border-color:#ced4da;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 body {
-    font-family: sans-serif;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif; 
+}
+.all{
+    background-color: var(--backgound-color1);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.container{
+    background-color: var(--backgound-color2);
+    box-shadow: var(--box-shadow);
+    max-width: 450px;
+    width: 100%;
+    border: solid 1.5px var(--border-color);
+    border-radius: 10px;
+    padding: 30px;
+}
+.container footer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+.container footer h1{
+    font-weight: 900;
+}
+.container form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.items{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.items label{
+    color: var(--text-color1);
+    font-weight: 500;
+}
+.items input{
+    height: 40px;
+    border-radius: 5px;
+    border: solid 1px var(--border-color);
+    background-color: var(--backgound-color1);
+    padding-left: 15px;
+    font-size: medium;
+    color: var(--text-color2);
+}
+.items input:focus{
+    outline: none;
+    border: solid 2px var(--text-color3);
+    box-shadow: 0 0 4px rgba(0, 123, 255, 0.4);
+}
+small{
+    color: var(--text-color2);
+    margin: auto 5px;
+}
+.checkbox{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: center;
+}
+.checkbox input{
+    width: 20px;
+    height: 20px;
+} 
+a{
+    text-decoration: none;
+    color: var(--text-color3);
+    font-weight: bold;
+}
+a:hover{
+    text-decoration: underline;
+    font-weight: bold;
+}
+.container button{
+    background-color: var(--text-color3);
+    border: none;
+    border-radius: 5px;
+    padding: 15px;
+    color: var(--text-color4);
+    font-weight: bold;
+    font-size: larger;
+    cursor: pointer;
+}
+.help {
+    margin-top: 30px;
 }
